@@ -1,0 +1,54 @@
+name: Radar — ler e gravar concursos captados
+
+# Mãos do agente para o Radar. Duas ações, disparadas via workflow_dispatch:
+# - ler:   GET /api/concursos (senha do painel) e publica o JSON como artifact "concursos".
+# - gravar: envia os concursos de data/captados/*.json para POST /api/collect (segredo da coleta).
+# Nenhum secret passa pelo chat: fica só nos secrets do repositório.
+
+on:
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: 'ler ou gravar'
+        type: choice
+        options: [ler, gravar]
+        default: ler
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      WORKER_URL: ${{ secrets.RADAR_WORKER_URL }}
+      SENHA: ${{ secrets.RADAR_SENHA }}
+      COLLECT_SECRET: ${{ secrets.RADAR_COLLECT_SECRET }}
+      ACAO: ${{ inputs.acao }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ler concursos
+        if: env.ACAO == 'ler'
+        run: |
+          mkdir -p out
+          curl -sS -f -H "Authorization: Bearer $SENHA" "$WORKER_URL/api/concursos" -o out/concursos.json
+          python3 -c "import json;d=json.load(open('out/concursos.json'));print(len(d),'concursos')"
+
+      - uses: actions/upload-artifact@v4
+        if: env.ACAO == 'ler'
+        with:
+          name: concursos
+          path: out/concursos.json
+
+      - name: Gravar concursos captados
+        if: env.ACAO == 'gravar'
+        run: |
+          shopt -s nullglob
+          arquivos=(data/captados/*.json)
+          if [ ${#arquivos[@]} -eq 0 ]; then echo "nada em data/captados/"; exit 0; fi
+          for f in "${arquivos[@]}"; do
+            echo "== $f"
+            curl -sS -f -X POST -H "Authorization: Bearer $COLLECT_SECRET" -H "Content-Type: application/json" \
+              --data-binary @"$f" "$WORKER_URL/api/collect"; echo
+          done

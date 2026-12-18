@@ -17,7 +17,7 @@
 //   POST   /api/manutencao/reparar -> conserta datas a partir de texto_bruto (Authorization: Bearer <secret>)
 //   POST   /api/manutencao/completar -> preenche campos vazios e o acompanhamento de uma leva (idem)
 //   POST   /api/collect            -> recebe candidatos brutos de um parser de Concurso (Authorization: Bearer <secret>)
-//   PATCH  /api/concursos/:id      -> atualiza status_interno e/ou apelido de um Concurso (ex: descartar/restaurar, renomear exibição)
+//   PATCH  /api/concursos/:id      -> atualiza status_interno, apelido, datas, link_oficial, campos (sobrescreve promotor/local/prêmio/destinado_a/inscricao) de um Concurso (ex: descartar/restaurar, renomear exibição)
 //   DELETE /api/concursos/:id      -> apaga um Concurso e deixa uma lápide (`_ignorado:<id>`) para a coleta não trazê-lo de volta
 //   GET    /api/oportunidades      -> lista todas as Oportunidades (Terrenos)
 //   GET    /api/corretores         -> lista todos os Corretores (Terrenos)
@@ -172,8 +172,8 @@ async function handlePatchConcurso(request, env, id) {
   }
   body = body || {};
 
-  if (!['status_interno', 'apelido', 'acompanhamento', 'completar', 'datas', 'link_oficial'].some(k => k in body)) {
-    return json({ error: 'nada pra atualizar — envie status_interno, apelido, datas, link_oficial, acompanhamento ou completar' }, 400);
+  if (!['status_interno', 'apelido', 'acompanhamento', 'completar', 'datas', 'link_oficial', 'campos'].some(k => k in body)) {
+    return json({ error: 'nada pra atualizar — envie status_interno, apelido, datas, link_oficial, campos, acompanhamento ou completar' }, 400);
   }
 
   const atualizado = { ...existente, atualizado_em: new Date().toISOString() };
@@ -215,6 +215,34 @@ async function handlePatchConcurso(request, env, id) {
     }
     atualizado.datas = novas;
     atualizado.datas_manuais = true;
+  }
+
+  // Correção de campos de texto (diferente de `completar`, que só preenche vazio): SOBRESCREVE o valor.
+  // Usado pelo agente quando o parser gravou um valor errado. null limpa o campo.
+  if ('campos' in body) {
+    const c = body.campos;
+    if (!c || typeof c !== 'object' || Array.isArray(c)) return json({ error: 'campos deve ser um objeto' }, 400);
+    const textoOuNull = v => v === null || (typeof v === 'string' && v.trim() && v.length < 2000);
+    for (const k of ['promotor', 'local_projeto', 'premio', 'destinado_a', 'descricao', 'contratacao']) {
+      if (!(k in c)) continue;
+      if (!textoOuNull(c[k])) return json({ error: `${k}: use texto (até 2000 caracteres) ou null` }, 400);
+      atualizado[k] = c[k] === null ? null : c[k].trim();
+    }
+    if ('inscricao' in c) {
+      const i = c.inscricao;
+      if (!i || typeof i !== 'object') return json({ error: 'campos.inscricao deve ser um objeto' }, 400);
+      const nova = { ...(atualizado.inscricao || {}) };
+      if ('gratuita' in i) {
+        if (i.gratuita !== null && typeof i.gratuita !== 'boolean') return json({ error: 'inscricao.gratuita: use true, false ou null' }, 400);
+        nova.gratuita = i.gratuita;
+      }
+      for (const k of ['custo', 'obs']) {
+        if (!(k in i)) continue;
+        if (!textoOuNull(i[k])) return json({ error: `inscricao.${k}: use texto ou null` }, 400);
+        nova[k] = i[k] === null ? null : i[k].trim();
+      }
+      atualizado.inscricao = nova;
+    }
   }
 
   if ('acompanhamento' in body) {

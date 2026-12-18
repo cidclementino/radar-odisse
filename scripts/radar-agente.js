@@ -12,7 +12,7 @@ const SENHA = process.env.SENHA || '';
 const ACAO = process.env.ACAO || 'ler';
 const DRY = process.env.DRY === '1';
 const ARQUIVO = process.env.PATCHES || 'data/agente/patches.json';
-const PERMITIDOS = new Set(['datas', 'link_oficial', 'status_interno']);
+const PERMITIDOS = new Set(['datas', 'link_oficial', 'status_interno', 'campos']);
 const ID_OK = /^[a-z]+-\d{4}-[0-9a-f]{8}$/;
 
 function falhar(msg) { console.error('::error::' + msg); process.exit(1); }

@@ -3,7 +3,7 @@ name: Radar — mãos do agente (ler / aplicar)
 # Disparado só à mão (workflow_dispatch), pelo agente Hermes ou pelo usuário.
 #  - ler:    GET /api/concursos e publica o JSON como artifact "concursos" (retenção de 1 dia).
 #  - aplicar: faz PATCH /api/concursos/:id com o que estiver em data/agente/patches.json
-#             (só datas, link_oficial e status_interno). dry=true só valida e mostra o que faria.
+#             (datas, link_oficial, status_interno e campos de texto). dry=true só valida e mostra o que faria.
 # Os secrets ficam só no repositório; nada deles aparece no log ou no chat.
 
 on:

@@ -172,8 +172,8 @@ async function handlePatchConcurso(request, env, id) {
   }
   body = body || {};
 
-  if (!['status_interno', 'apelido', 'acompanhamento', 'completar', 'datas'].some(k => k in body)) {
-    return json({ error: 'nada pra atualizar — envie status_interno, apelido, datas, acompanhamento ou completar' }, 400);
+  if (!['status_interno', 'apelido', 'acompanhamento', 'completar', 'datas', 'link_oficial'].some(k => k in body)) {
+    return json({ error: 'nada pra atualizar — envie status_interno, apelido, datas, link_oficial, acompanhamento ou completar' }, 400);
   }
 
   const atualizado = { ...existente, atualizado_em: new Date().toISOString() };
@@ -183,6 +183,15 @@ async function handlePatchConcurso(request, env, id) {
       return json({ error: `status_interno inválido — use um de: ${[...STATUS_VALIDOS].join(', ')}` }, 400);
     }
     atualizado.status_interno = body.status_interno;
+  }
+
+  // Site oficial do concurso (link de chamada). Só endereço http(s); null limpa.
+  if ('link_oficial' in body) {
+    const link = body.link_oficial;
+    if (link !== null && !(typeof link === 'string' && /^https?:\/\/[^\s]+$/.test(link.trim()))) {
+      return json({ error: 'link_oficial: use uma URL http(s) ou null' }, 400);
+    }
+    atualizado.link_oficial = link === null ? null : link.trim();
   }
 
   if ('apelido' in body) {

@@ -1,1 +1,6 @@
-[]
+[
+ {"id":"conc-2026-1c98cbea","motivo":"Página: '16/11 a 18/01/2027 – Inscrições'; 'até 18/01/2027 – Entrega das propostas'","body":{"datas":{"inscricao_fim":"2027-01-18","entrega_fim":"2027-01-18"}}},
+ {"id":"comp-2026-cda8767c","motivo":"Página: 'Registration: 20th December 2026'; 'Submission: 30th December 2026' (ficha antes clonada de outro concurso)","body":{"datas":{"inscricao_fim":"2026-12-20","entrega_fim":"2026-12-30"}}},
+ {"id":"conc-2026-bea1ab52","motivo":"Inscrição encerrou em 15/04/2026 (vencido); arquivar por decisão do usuário","body":{"status_interno":"descartado"}},
+ {"id":"iab-2026-4063ad3e","motivo":"Inscrição encerrou em 28/10/2026 (vencido); arquivar por decisão do usuário","body":{"status_interno":"descartado"}}
+]

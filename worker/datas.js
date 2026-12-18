@@ -24,6 +24,13 @@ function iso(ano, mesTexto, dia) {
 // "Registration Deadline:  Oct 4, 2026" · "Register/Submit Deadline: Sunday, Oct 4, 2026" · "Reg/Sub: Oct 4, 2026"
 const DATA = '(?:[A-Za-z]{3,9},?\\s+)?([A-Za-z]{3,9})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?,?\\s+(\\d{4})';
 
+// Formato numérico dd/mm/aaaa, igual a parsers/lib/normalize.js (extractDates) — manter em sincronia.
+// "01/12/2026 a 05/02/2027 – Inscrições" = janela: o fim é a SEGUNDA data.
+// "até 14/03/2027 – Entrega" = prazo de entrega.
+const RE_INTERVALO_NUM = /(\d{2})\/(\d{2})\/(\d{4})\s*(?:a|até|ate|-|–|—)\s*(\d{2})\/(\d{2})\/(\d{4})/i;
+const RE_ENTREGA_NUM_A = /(?:at[ée]\s+)?(\d{2})\/(\d{2})\/(\d{4})\s*[–—-]?\s*(?:entrega|submiss)/i;
+const RE_ENTREGA_NUM_B = /(?:entrega|submiss)[^\n\d]{0,40}?at[ée]\s+(\d{2})\/(\d{2})\/(\d{4})/i;
+
 export function datasDoTexto(texto) {
   const t = String(texto || '');
   const achar = re => { const m = t.match(re); return m ? iso(m[3], m[1], m[2]) : null; };
@@ -31,6 +38,11 @@ export function datasDoTexto(texto) {
     || achar(new RegExp(`\\breg(?:\\/sub)?\\s*:\\s*${DATA}`, 'i'));
   let entrega = achar(new RegExp(`submission\\s+deadline\\s*:?\\s*${DATA}`, 'i'))
     || achar(new RegExp(`\\bsub\\s*:\\s*${DATA}`, 'i'));
+  // PT numérico: intervalo → fim da janela; "até dd/mm/aaaa – Entrega" → entrega
+  const mInt = t.match(RE_INTERVALO_NUM);
+  if (!inscricao && mInt) inscricao = `${mInt[6]}-${mInt[5]}-${mInt[4]}`;
+  const mEnt = t.match(RE_ENTREGA_NUM_A) || t.match(RE_ENTREGA_NUM_B);
+  if (!entrega && mEnt) entrega = `${mEnt[3]}-${mEnt[2]}-${mEnt[1]}`;
   // "Register/Submit Deadline" e "Reg/Sub" valem para os dois prazos
   if (/register\/submit|reg\/sub/i.test(t)) entrega = entrega || inscricao;
   return { inscricao_fim: inscricao, entrega_fim: entrega };
@@ -47,6 +59,19 @@ export function repararDatas(c) {
     const lidas = datasDoTexto(datas.texto_bruto);
     if (!datas.inscricao_fim && lidas.inscricao_fim) { datas.inscricao_fim = lidas.inscricao_fim; mudou = true; }
     if (!datas.entrega_fim && lidas.entrega_fim) { datas.entrega_fim = lidas.entrega_fim; mudou = true; }
+  }
+  // Registros gravados com a leitura antiga (primeira data do texto = abertura da janela) já têm
+  // inscricao_fim preenchido, errado. Quando o texto traz o intervalo explícito, a leitura nova
+  // corrige o valor. Datas corrigidas à mão (datas_manuais) nunca são mexidas.
+  if (!c.datas_manuais && datas.texto_bruto) {
+    const lidas = datasDoTexto(datas.texto_bruto);
+    if (RE_INTERVALO_NUM.test(datas.texto_bruto) && lidas.inscricao_fim && lidas.inscricao_fim !== datas.inscricao_fim) {
+      datas.inscricao_fim = lidas.inscricao_fim; mudou = true;
+    }
+    if ((RE_ENTREGA_NUM_A.test(datas.texto_bruto) || RE_ENTREGA_NUM_B.test(datas.texto_bruto))
+        && lidas.entrega_fim && lidas.entrega_fim !== datas.entrega_fim) {
+      datas.entrega_fim = lidas.entrega_fim; mudou = true;
+    }
   }
   return mudou ? { ...c, datas } : null;
 }

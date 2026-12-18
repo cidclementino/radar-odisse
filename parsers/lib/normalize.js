@@ -101,6 +101,20 @@ function extractDates(texto) {
   const mEnt = t.match(regEntEn);
   if (mEnt) entrega_fim = `${mEnt[3]}-${MESES_EN[mEnt[2].toLowerCase()]}-${mEnt[1].padStart(2, '0')}`;
 
+  // PT numérico em intervalo: "01/12/2026 a 05/02/2027 – Inscrições" = janela de inscrição.
+  // O fim da janela é a SEGUNDA data (a primeira é a abertura). Sem isso, a primeira data do
+  // texto virava inscricao_fim e o concurso aparecia como encerrado.
+  const RE_INTERVALO_NUM = /(\d{2})\/(\d{2})\/(\d{4})\s*(?:a|até|ate|-|–|—)\s*(\d{2})\/(\d{2})\/(\d{4})/i;
+  const mIntervalo = t.match(RE_INTERVALO_NUM);
+  if (!inscricao_fim && mIntervalo) inscricao_fim = `${mIntervalo[6]}-${mIntervalo[5]}-${mIntervalo[4]}`;
+
+  // PT numérico marcado como entrega: "até 14/03/2027 – Entrega das propostas"
+  // (ou "Entrega ... até 14/03/2027"). Só vale quando a palavra Entrega/Submissão está por perto.
+  const RE_ENTREGA_NUM_A = /(?:at[ée]\s+)?(\d{2})\/(\d{2})\/(\d{4})\s*[–—-]?\s*(?:entrega|submiss)/i;
+  const RE_ENTREGA_NUM_B = /(?:entrega|submiss)[^\n\d]{0,40}?at[ée]\s+(\d{2})\/(\d{2})\/(\d{4})/i;
+  const mEntNum = t.match(RE_ENTREGA_NUM_A) || t.match(RE_ENTREGA_NUM_B);
+  if (!entrega_fim && mEntNum) entrega_fim = `${mEntNum[3]}-${mEntNum[2]}-${mEntNum[1]}`;
+
   // PT: "até 15 de julho de 2026" — usado tanto pra inscrição quanto entrega,
   // dependendo do contexto textual (a primeira ocorrência geralmente é inscrição).
   if (!inscricao_fim) {

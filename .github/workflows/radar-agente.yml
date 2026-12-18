@@ -1,0 +1,50 @@
+name: Radar — mãos do agente (ler / aplicar)
+
+# Disparado só à mão (workflow_dispatch), pelo agente Hermes ou pelo usuário.
+#  - ler:    GET /api/concursos e publica o JSON como artifact "concursos" (retenção de 1 dia).
+#  - aplicar: faz PATCH /api/concursos/:id com o que estiver em data/agente/patches.json
+#             (só datas, link_oficial e status_interno). dry=true só valida e mostra o que faria.
+# Os secrets ficam só no repositório; nada deles aparece no log ou no chat.
+
+on:
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: 'ler ou aplicar'
+        type: choice
+        options: [ler, aplicar]
+        default: ler
+      dry:
+        description: 'aplicar em modo simulação (não grava)'
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: radar-agente
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Executar
+        env:
+          WORKER_URL: ${{ secrets.RADAR_WORKER_URL }}
+          SENHA: ${{ secrets.RADAR_SENHA }}
+          ACAO: ${{ inputs.acao }}
+          DRY: ${{ inputs.dry && '1' || '0' }}
+        run: node scripts/radar-agente.js
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: concursos
+          path: out/
+          retention-days: 1
+          if-no-files-found: ignore

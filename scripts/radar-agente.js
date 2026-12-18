@@ -1,6 +1,9 @@
 #!/usr/bin/env node
 // Mãos do agente Hermes no Radar. Duas ações (env ACAO):
 //   ler     — GET /api/concursos e grava out/concursos.json
+//   coletar — lê data/agente/novos.json (Concursos analisados, já com evidência) e faz POST /api/collect
+//             (usa COLLECT_SECRET). Pula ids já no registro; DRY=1 só valida. Ao final relê o registro e
+//             confirma quais ids entraram (fusões e revisões aparecem no resultado do Worker).
 //   aplicar — lê data/agente/patches.json ([{ id, motivo?, body }]) e faz PATCH /api/concursos/:id.
 //             Com DRY=1 só valida e mostra o que faria. Ao final relê o registro (out/concursos-depois.json).
 // Só aceita no body: datas, link_oficial, status_interno (o que o PATCH do Worker já suporta).
@@ -11,6 +14,8 @@ const BASE = (process.env.WORKER_URL || '').replace(/\/+$/, '');
 const SENHA = process.env.SENHA || '';
 const ACAO = process.env.ACAO || 'ler';
 const DRY = process.env.DRY === '1';
+const COLLECT = process.env.COLLECT_SECRET || '';
+const NOVOS = process.env.NOVOS || 'data/agente/novos.json';
 const ARQUIVO = process.env.PATCHES || 'data/agente/patches.json';
 const PERMITIDOS = new Set(['datas', 'link_oficial', 'status_interno', 'campos']);
 const ID_OK = /^[a-z]+-\d{4}-[0-9a-f]{8}$/;
@@ -18,10 +23,10 @@ const ID_OK = /^[a-z]+-\d{4}-[0-9a-f]{8}$/;
 function falhar(msg) { console.error('::error::' + msg); process.exit(1); }
 if (!BASE || !SENHA) falhar('Faltam os secrets RADAR_WORKER_URL e/ou RADAR_SENHA.');
 
-async function chamar(metodo, caminho, corpo) {
+async function chamar(metodo, caminho, corpo, token = SENHA) {
   const r = await fetch(BASE + caminho, {
     method: metodo,
-    headers: { Authorization: `Bearer ${SENHA}`, ...(corpo ? { 'Content-Type': 'application/json' } : {}) },
+    headers: { Authorization: `Bearer ${token}`, ...(corpo ? { 'Content-Type': 'application/json' } : {}) },
     body: corpo ? JSON.stringify(corpo) : undefined,
   });
   const texto = await r.text();
@@ -48,7 +53,39 @@ function validar(patches) {
   });
 }
 
+const DATA_OK = v => v === null || /^\d{4}-\d{2}-\d{2}$/.test(v);
+function validarNovos(itens) {
+  if (!Array.isArray(itens)) falhar(`${NOVOS} deve ser uma lista.`);
+  for (const c of itens) {
+    if (!ID_OK.test(c.id || '')) falhar(`novo: id inválido (${c.id}).`);
+    if (!c.nome || !/^https?:\/\//.test(c.fonte_url_original || '')) falhar(`${c.id}: faltam nome ou fonte_url_original.`);
+    if (c.status_interno !== 'monitorando') falhar(`${c.id}: item novo entra como monitorando.`);
+    if (!c.datas || !DATA_OK(c.datas.inscricao_fim) || !DATA_OK(c.datas.entrega_fim)) falhar(`${c.id}: datas inválidas.`);
+    if (!c.datas.inscricao_fim && !c.datas.entrega_fim) falhar(`${c.id}: sem nenhuma data.`);
+  }
+}
+
+async function coletar() {
+  if (!COLLECT) falhar('Falta o secret RADAR_COLLECT_SECRET.');
+  const itens = JSON.parse(fs.readFileSync(NOVOS, 'utf8'));
+  validarNovos(itens);
+  const antes = await ler('out/concursos-antes.json');
+  const ja = new Set(antes.map(c => c.id));
+  const enviar = itens.filter(c => !ja.has(c.id));
+  console.log(`${itens.length} novos no arquivo, ${enviar.length} a enviar${DRY ? ' (DRY: nada será gravado)' : ''}`);
+  if (DRY || !enviar.length) { enviar.forEach(c => console.log(`DRY  ${c.id} ${c.nome}`)); return; }
+  const r = await chamar('POST', '/api/collect', enviar, COLLECT);
+  console.log(`POST /api/collect -> ${r.status} ${JSON.stringify(r.dados)}`);
+  if (!r.ok) falhar('Worker recusou a coleta.');
+  const depois = await ler('out/concursos-depois.json');
+  const ids = new Set(depois.map(c => c.id));
+  let faltam = 0;
+  for (const c of enviar) { const ok = ids.has(c.id); console.log(`${ok ? 'OK  ' : 'FALTA'} ${c.id} ${c.nome}`); if (!ok) faltam++; }
+  if (faltam) console.log(`::warning::${faltam} item(ns) não aparecem pelo id (fundidos em outro registro ou enviados à revisão — veja o resultado acima).`);
+}
+
 (async () => {
+  if (ACAO === 'coletar') { await coletar(); return; }
   if (ACAO === 'ler') { await ler('out/concursos.json'); return; }
   if (ACAO !== 'aplicar') falhar(`ACAO desconhecida: ${ACAO}`);
 

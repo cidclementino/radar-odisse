@@ -1,0 +1,107 @@
+[
+ {
+  "id": "bust-2026-6d71093a",
+  "nome": "Hawaiʻi Affordable Housing Challenge",
+  "promotor": "Buildner",
+  "local_projeto": "Maui County",
+  "destinado_a": null,
+  "escopo": [
+   "arquitetura"
+  ],
+  "tipo": "internacional",
+  "imagem_url": null,
+  "premio": "25,000 USD",
+  "inscricao": {
+   "gratuita": null,
+   "custo": null,
+   "obs": null
+  },
+  "banca_definida": null,
+  "banca_obs": null,
+  "datas": {
+   "inscricao_fim": "2027-07-21",
+   "entrega_fim": "2027-09-02",
+   "resultado_previsto": null,
+   "texto_bruto": "Final registration deadline: July 21, 2027; Closing date for submission: September 2, 2027 (23:59 London time)"
+  },
+  "link_oficial": "https://architecturecompetitions.com/hawaiihousing",
+  "status_interno": "monitorando",
+  "motivo_descarte": null,
+  "fontes": [
+   "bustler.net"
+  ],
+  "fonte_url_original": "https://bustler.net/competitions/10784/hawai-i-affordable-housing-challenge",
+  "coletado_em": "2026-12-18T00:00:00.000Z",
+  "atualizado_em": "2026-12-18T00:00:00.000Z"
+ },
+ {
+  "id": "comp-2026-0cc33fd0",
+  "nome": "Architecture Portfolio Challenge 2026",
+  "promotor": "Architerrax",
+  "local_projeto": "International (online)",
+  "destinado_a": "For students and graduates",
+  "escopo": [
+   "arquitetura"
+  ],
+  "tipo": "internacional",
+  "imagem_url": null,
+  "premio": "USD 2,500 total prize pool",
+  "inscricao": {
+   "gratuita": false,
+   "custo": "USD 60",
+   "obs": null
+  },
+  "banca_definida": null,
+  "banca_obs": null,
+  "datas": {
+   "inscricao_fim": "2026-12-31",
+   "entrega_fim": "2027-01-10",
+   "resultado_previsto": null,
+   "texto_bruto": "Submission: 10th January 2027 Registration: 31st December 2026 (registration fee USD 60)"
+  },
+  "link_oficial": null,
+  "status_interno": "monitorando",
+  "motivo_descarte": null,
+  "fontes": [
+   "competitions.archi"
+  ],
+  "fonte_url_original": "https://competitions.archi/competition/architecture-portfolio-challenge-2026/",
+  "coletado_em": "2026-12-18T00:00:00.000Z",
+  "atualizado_em": "2026-12-18T00:00:00.000Z"
+ },
+ {
+  "id": "comp-2026-409ec6f1",
+  "nome": "International 3D art challenge: Thought and Memory",
+  "promotor": "CGMood e 3dmilan",
+  "local_projeto": "Online / Digital submission",
+  "destinado_a": "Free to enter",
+  "escopo": [
+   "arquitetura"
+  ],
+  "tipo": "internacional",
+  "imagem_url": null,
+  "premio": "€1,000 cash prize, V-Ray and Corona licenses, and more.",
+  "inscricao": {
+   "gratuita": true,
+   "custo": null,
+   "obs": null
+  },
+  "banca_definida": null,
+  "banca_obs": null,
+  "datas": {
+   "inscricao_fim": "2027-03-01",
+   "entrega_fim": "2027-03-01",
+   "resultado_previsto": null,
+   "texto_bruto": "Submission: 1st March 2027 Registration: 1st March 2027"
+  },
+  "link_oficial": "https://cgmood.com/competition/thought-and-memory",
+  "status_interno": "monitorando",
+  "motivo_descarte": null,
+  "fontes": [
+   "competitions.archi"
+  ],
+  "fonte_url_original": "https://competitions.archi/competition/international-3d-art-challenge-thought-and-memory/",
+  "coletado_em": "2026-12-18T00:00:00.000Z",
+  "atualizado_em": "2026-12-18T00:00:00.000Z"
+ }
+]

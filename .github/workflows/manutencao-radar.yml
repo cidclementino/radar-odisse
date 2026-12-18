@@ -1,0 +1,69 @@
+name: Manutenção do Radar (reparo de datas e link oficial)
+
+# Operações pontuais no Worker "radar-odisse" usando os secrets deste repositório.
+# - reparar: POST /api/manutencao/reparar (conserta datas a partir de texto_bruto)
+# - link: acha o concurso pelo nome (GET /api/concursos) e grava link_oficial (PATCH)
+# Disparar: Actions → "Manutenção do Radar" → Run workflow. Usa RADAR_WORKER_URL e RADAR_COLLECT_SECRET.
+
+on:
+  workflow_dispatch:
+    inputs:
+      reparar:
+        description: 'Rodar o reparo de datas em todos os concursos'
+        type: boolean
+        default: false
+      nome_concurso:
+        description: 'Nome (ou trecho) do concurso para gravar o link oficial; vazio = não grava'
+        type: string
+        required: false
+        default: ''
+      link_oficial:
+        description: 'URL http(s) do site oficial'
+        type: string
+        required: false
+        default: ''
+
+concurrency:
+  group: radar-manutencao
+  cancel-in-progress: false
+
+jobs:
+  manutencao:
+    runs-on: ubuntu-latest
+    env:
+      WORKER_URL: ${{ secrets.RADAR_WORKER_URL }}
+      COLLECT_SECRET: ${{ secrets.RADAR_COLLECT_SECRET }}
+      NOME: ${{ inputs.nome_concurso }}
+      LINK: ${{ inputs.link_oficial }}
+      REPARAR: ${{ inputs.reparar }}
+    steps:
+      - name: Reparar datas
+        if: ${{ inputs.reparar }}
+        run: |
+          curl -sS -f -X POST "$WORKER_URL/api/manutencao/reparar" \
+            -H "Authorization: Bearer $COLLECT_SECRET" | tee reparo.json
+          echo
+
+      - name: Gravar link oficial
+        if: ${{ inputs.nome_concurso != '' && inputs.link_oficial != '' }}
+        run: |
+          set -euo pipefail
+          curl -sS -f "$WORKER_URL/api/concursos" -H "Authorization: Bearer $COLLECT_SECRET" -o concursos.json
+          ID=$(python3 - <<'PY'
+          import json, os, sys, unicodedata
+          def norm(s):
+              s = unicodedata.normalize('NFD', s or '').encode('ascii', 'ignore').decode().lower()
+              return ' '.join(s.split())
+          busca = norm(os.environ['NOME'])
+          achados = [c for c in json.load(open('concursos.json')) if busca in norm(c.get('nome'))]
+          if len(achados) != 1:
+              sys.exit(f'esperava 1 concurso para "{os.environ["NOME"]}", achei {len(achados)}: ' + ', '.join(c.get('nome','') for c in achados))
+          print(achados[0]['id'])
+          PY
+          )
+          echo "concurso: $ID"
+          curl -sS -f -X PATCH "$WORKER_URL/api/concursos/$ID" \
+            -H "Authorization: Bearer $COLLECT_SECRET" -H "Content-Type: application/json" \
+            -d "$(python3 -c 'import json,os; print(json.dumps({"link_oficial": os.environ["LINK"]}))')" | tee link.json
+          echo
+          python3 -c "import json; d=json.load(open('link.json')); assert d.get('link_oficial')==__import__('os').environ['LINK'], d; print('ok: link_oficial gravado')"

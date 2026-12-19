@@ -24,7 +24,7 @@
 // fonte+link+titulo — ver generateId em lib/normalize.js), e a listagem já
 // entrega link+titulo. Então dá pra saber se o item já é conhecido ANTES de
 // gastar o fetch de detalhe. `parse(idsConhecidos)` recebe o Set de ids que
-// o Worker já tem (ver scripts/collect-and-send.js) e pula o fetch de
+// o Worker já tem (ver scripts/enumerar-candidatos.js) e pula o fetch de
 // detalhe — e nem reenvia o item — pra tudo que já está cadastrado.
 //
 // DECISÃO — "Location: Concept": mantido literal (não normalizado pra
@@ -343,7 +343,7 @@ async function buscarDetalhe(item) {
 
 /**
  * @param {Set<string>} idsConhecidos - ids de Concurso já existentes no Worker
- *   (ver scripts/collect-and-send.js). Opcional — se não vier, roda sem a
+ *   (ver scripts/enumerar-candidatos.js). Opcional — se não vier, roda sem a
  *   otimização de skip (busca detalhe de tudo, igual antes).
  *
  * Como o `id` é determinístico (hash de fonte+link+titulo, ver generateId em

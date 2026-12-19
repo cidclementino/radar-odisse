@@ -5,7 +5,7 @@
   "description": "Painel interno de monitoramento de concursos de arquitetura, urbanismo, paisagismo e design — Odisse Estúdio",
   "main": "index.js",
   "scripts": {
-    "collect": "node scripts/collect-and-send.js",
+    "collect": "node scripts/enumerar-candidatos.js",
     "collect:terrenos": "node scripts/collect-terrenos-and-send.js",
     "parse:concursosdeprojeto": "node parsers/concursosdeprojeto.js",
     "parse:competitionsarchi": "node parsers/competitionsarchi.js",

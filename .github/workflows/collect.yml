@@ -1,5 +1,7 @@
 name: Coleta semanal do Radar Odisse
 
+# Modo B: só enumera candidatos (id, nome, fonte, link). Não grava nada no Worker e não usa secrets.
+# A análise e a gravação são feitas pelo agente (BRIEFING.md, "Rodada semanal do agente").
 on:
   schedule:
     # Toda segunda-feira às 08:00 UTC (05:00 em João Pessoa)
@@ -7,7 +9,7 @@ on:
   workflow_dispatch: {} # permite rodar manualmente pela aba Actions
 
 jobs:
-  coletar:
+  enumerar:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -19,17 +21,12 @@ jobs:
       - name: Instalar dependências
         run: npm ci
 
-      - name: Rodar todos os parsers e enviar pro Worker
-        env:
-          WORKER_URL: ${{ secrets.RADAR_WORKER_URL }}
-          COLLECT_SECRET: ${{ secrets.RADAR_COLLECT_SECRET }}
-        run: node scripts/collect-and-send.js
+      - name: Enumerar candidatos com os parsers
+        run: node scripts/enumerar-candidatos.js
 
-      # Lê os sites oficiais para preencher banner e prazos que faltam e atualizar os concursos em
-      # acompanhamento. Não derruba a coleta se algum site falhar.
-      - name: Completar concursos pelos sites oficiais
-        if: always()
-        env:
-          WORKER_URL: ${{ secrets.RADAR_WORKER_URL }}
-          COLLECT_SECRET: ${{ secrets.RADAR_COLLECT_SECRET }}
-        run: node scripts/completar-concursos.js
+      - name: Publicar candidatos
+        uses: actions/upload-artifact@v4
+        with:
+          name: candidatos
+          path: out/candidatos.json
+          retention-days: 7

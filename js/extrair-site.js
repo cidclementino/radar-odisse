@@ -7,7 +7,7 @@
 // valem a leitura (regras, prêmios, cronograma…).
 //
 // Só usa texto e expressões regulares — sem DOM — para rodar igual no navegador (página de
-// Acompanhamento) e no Node (scripts/completar-concursos.js, na coleta semanal).
+// Acompanhamento) e no Node (scripts/ler-acompanhamento.js, rodado pelo agente).
 // É heurística: os trechos vão para a tela junto com o valor, para conferir no próprio site.
 
 (function (raiz, fabrica) {

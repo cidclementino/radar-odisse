@@ -1,7 +1,7 @@
 [
  {
   "id": "conc-2026-05da4a07",
-  "motivo": "releitura de acompanhamento (0 dias)",
+  "motivo": "releitura de acompanhamento (6 dias); entrega_fim 2027-04-02 — trecho: \"Data e Hora Limite para Entrega das Propostas (até 23h59, horário de Brasília) De 15 de março de 2027 até 2 de abril de 2027\" (registro tinha 2027-03-14, vindo de texto_bruto truncado)",
   "body": {
    "acompanhamento": {
     "site": {
@@ -145,6 +145,9 @@
     },
     "erro": null,
     "lido_em": "2026-12-19T01:00:40.078Z"
+   },
+   "datas": {
+    "entrega_fim": "2027-04-02"
    }
   }
  }

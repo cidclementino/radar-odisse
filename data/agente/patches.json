@@ -1,27 +1,93 @@
 [
  {
-  "id": "iabs-2026-b542d7aa",
-  "motivo": "link_oficial: botão \"mais informações e inscrições\" da publicação do IABsp aponta para https://museudacidade.com.br/ (site do Concurso Museu da Cidade de Maringá)",
+  "id": "fade-2026-ec9f3766",
+  "motivo": "vencido: inscripción 30/11/2026 e entrega 02/12/2026 (cronograma da página)",
   "body": {
-   "link_oficial": "https://museudacidade.com.br/"
+   "status_interno": "descartado"
   }
  },
  {
-  "id": "bust-2026-6d71093a",
-  "motivo": "banner do site oficial (completar só preenche vazio)",
+  "id": "fade-2026-b61d24a1",
+  "motivo": "vencido: cierre 09/12/2026 (calendário da página)",
   "body": {
-   "completar": {
-    "imagem_url": "https://storage.architecturecompetitions.com/upload/14.12.2026/e7b1d86b48d93fb62c92c99fcc03d592.png"
-   }
+   "status_interno": "descartado"
   }
  },
  {
-  "id": "comp-2026-ceb65331",
-  "motivo": "banner do site oficial (completar só preenche vazio)",
+  "id": "soce-2026-4f5baadf",
+  "motivo": "vencido: entrega 25/09/2026, fallo 13/10/2026 (calendário da página)",
   "body": {
-   "completar": {
-    "imagem_url": "https://competitions.archi/wp-content/uploads/2026/11/66310.png"
-   }
+   "status_interno": "descartado"
+  }
+ },
+ {
+  "id": "soce-2026-b990bfc0",
+  "motivo": "vencido: cierre y entrega 30/03/2026 (calendário da página)",
+  "body": {
+   "status_interno": "descartado"
+  }
+ },
+ {
+  "id": "soce-2026-5cd7ce6a",
+  "motivo": "estudantil: premio para estudiantes de arquitectura, não é concurso de projeto com contratação",
+  "body": {
+   "status_interno": "descartado"
+  }
+ },
+ {
+  "id": "cae-2026-cfeb6f4e",
+  "motivo": "resultado: veredicto lido em 03/12/2026 (página do CAE-P)",
+  "body": {
+   "status_interno": "descartado"
+  }
+ },
+ {
+  "id": "cap-2026-f8fbd419",
+  "motivo": "bienal/prêmio: XXI Bienal Nacional de Arquitectura Peruana (Ayacucho 2026), não é concurso de projeto com contratação",
+  "body": {
+   "status_interno": "descartado"
+  }
+ },
+ {
+  "id": "cap-2026-a3f15d90",
+  "motivo": "bienal/prêmio: XXI Bienal Nacional de Arquitectura Peruana (Ayacucho 2026), não é concurso de projeto com contratação",
+  "body": {
+   "status_interno": "descartado"
+  }
+ },
+ {
+  "id": "cap-2026-32c1906c",
+  "motivo": "bienal/prêmio: XXI Bienal Nacional de Arquitectura Peruana (Ayacucho 2026), não é concurso de projeto com contratação",
+  "body": {
+   "status_interno": "descartado"
+  }
+ },
+ {
+  "id": "cap-2026-0afa7918",
+  "motivo": "bienal/prêmio: XXI Bienal Nacional de Arquitectura Peruana (Ayacucho 2026), não é concurso de projeto com contratação",
+  "body": {
+   "status_interno": "descartado"
+  }
+ },
+ {
+  "id": "cap-2026-457a268b",
+  "motivo": "bienal/prêmio: XXI Bienal Nacional de Arquitectura Peruana (Ayacucho 2026), não é concurso de projeto com contratação",
+  "body": {
+   "status_interno": "descartado"
+  }
+ },
+ {
+  "id": "cap-2026-e7a6c18f",
+  "motivo": "bienal/prêmio: XXI Bienal Nacional de Arquitectura Peruana (Ayacucho 2026), não é concurso de projeto com contratação",
+  "body": {
+   "status_interno": "descartado"
+  }
+ },
+ {
+  "id": "cap-2026-6f5a91f8",
+  "motivo": "bienal/prêmio: XXI Bienal Nacional de Arquitectura Peruana (Ayacucho 2026), não é concurso de projeto com contratação",
+  "body": {
+   "status_interno": "descartado"
   }
  }
 ]

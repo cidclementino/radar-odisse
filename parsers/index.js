@@ -7,7 +7,7 @@
 //
 // competitionsarchi.js aceita um parâmetro opcional em `parse(idsConhecidos)`
 // pra pular fetch de detalhe de itens já cadastrados — ver
-// scripts/enumerar-candidatos.js (hoje chamado sem o Set: busca detalhe de tudo).
+// scripts/enumerar-candidatos.js (recebe o Set de ids conhecidos, lido de data/agente/ids-conhecidos.json).
 
 module.exports = [
   require('./concursosdeprojeto'),

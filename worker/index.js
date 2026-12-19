@@ -357,9 +357,10 @@ async function handleReparar(request, env) {
 }
 
 /**
- * POST /api/manutencao/completar — recebe { itens: [{ id, campos?, acompanhamento? }] } da coleta
- * (scripts/completar-concursos.js, que lê os sites oficiais). Preenche só campos vazios; o
- * acompanhamento é substituído. Marca `completado_em` para a coleta não tentar de novo toda semana.
+ * POST /api/manutencao/completar — recebe { itens: [{ id, campos?, acompanhamento? }] } (uso manual e
+ * manutencao-radar.yml; a coleta semanal não chama mais). Preenche só campos vazios; o
+ * acompanhamento é substituído. Marca `completado_em`. A leitura dos sites oficiais hoje é do agente
+ * (scripts/ler-acompanhamento.js, via PATCH /api/concursos/:id).
  */
 async function handleCompletar(request, env) {
   if (!autorizado(request, env)) return json({ error: 'não autorizado' }, 401);

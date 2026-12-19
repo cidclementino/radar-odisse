@@ -1,153 +1,26 @@
 [
  {
-  "id": "conc-2026-05da4a07",
-  "motivo": "releitura de acompanhamento (6 dias); entrega_fim 2027-04-02 — trecho: \"Data e Hora Limite para Entrega das Propostas (até 23h59, horário de Brasília) De 15 de março de 2027 até 2 de abril de 2027\" (registro tinha 2027-03-14, vindo de texto_bruto truncado)",
+  "id": "iabs-2026-b542d7aa",
+  "motivo": "link_oficial: botão \"mais informações e inscrições\" da publicação do IABsp aponta para https://museudacidade.com.br/ (site do Concurso Museu da Cidade de Maringá)",
   "body": {
-   "acompanhamento": {
-    "site": {
-     "url": "https://chamada-aberta.institutopedra.org.br/",
-     "titulo": "Chamada Aberta – Museu de Arte da Barra – Seleção de Estudo Preliminar de Arquitetura para a implantação do Museu de Arte da Barra, em Salvador (BA)",
-     "descricao": "Chamada Aberta – Museu de Arte da Barra – Seleção de Estudo Preliminar de Arquitetura para a implantação do Museu de Arte da Barra, em Salvador (BA)",
-     "imagem": null,
-     "datas": [
-      {
-       "tipo": "outra",
-       "data": "2026-12-01",
-       "trecho": "Cronograma A partir de 1 de dezembro de 2026"
-      },
-      {
-       "tipo": "abertura",
-       "data": "2026-12-01",
-       "trecho": "Lançamento da Chamada Aberta De 1 de dezembro de 2026 até 5 de fevereiro de 2027"
-      },
-      {
-       "tipo": "prazo",
-       "data": "2026-12-01",
-       "trecho": "De 1 de dezembro de 2026 até 5 de fevereiro de 2027"
-      },
-      {
-       "tipo": "inscricao",
-       "data": "2026-12-01",
-       "trecho": "Período de Inscrições ⏱ 49 dias 1h restantes De 1 de dezembro de 2026 até 5 de fevereiro de 2027"
-      },
-      {
-       "tipo": "perguntas",
-       "data": "2026-12-01",
-       "trecho": "Consultas Limite para Pedidos de Esclarecimento de 1 de dezembro de 2026 até 5 de fevereiro de 2027"
-      },
-      {
-       "tipo": "prazo",
-       "data": "2027-02-05",
-       "trecho": "Lançamento da Chamada Aberta De 1 de dezembro de 2026 até 5 de fevereiro de 2027"
-      },
-      {
-       "tipo": "inscricao",
-       "data": "2027-02-05",
-       "trecho": "Inscrições Período de Inscrições de 1 de dezembro de 2026 até 5 de fevereiro de 2027"
-      },
-      {
-       "tipo": "perguntas",
-       "data": "2027-02-05",
-       "trecho": "Consultas Limite para Pedidos de Esclarecimento de 1 de dezembro de 2026 até 5 de fevereiro de 2027"
-      },
-      {
-       "tipo": "outra",
-       "data": "2027-02-12",
-       "trecho": "Limite para Pedidos de Esclarecimento ⏱ 49 dias 1h restantes A partir de 12 de fevereiro de 2027"
-      },
-      {
-       "tipo": "prazo",
-       "data": "2027-02-12",
-       "trecho": "Os pedidos de esclarecimento podem ser enviados até 05/02/2027 pelo botão abaixo. As respostas serão publicadas nesta seção em 12/02/2027, sem identificação de autoria."
-      },
-      {
-       "tipo": "prazo",
-       "data": "2027-03-14",
-       "trecho": "Publicação das Respostas aos Esclarecimentos Até 14 de março de 2027"
-      },
-      {
-       "tipo": "entrega",
-       "data": "2027-03-15",
-       "trecho": "Data e Hora Limite para Entrega das Propostas (até 23h59, horário de Brasília) De 15 de março de 2027 até 2 de abril de 2027"
-      },
-      {
-       "tipo": "prazo",
-       "data": "2027-03-15",
-       "trecho": "De 15 de março de 2027 até 2 de abril de 2027"
-      },
-      {
-       "tipo": "prazo",
-       "data": "2027-04-02",
-       "trecho": "Data e Hora Limite para Entrega das Propostas (até 23h59, horário de Brasília) De 15 de março de 2027 até 2 de abril de 2027"
-      },
-      {
-       "tipo": "outra",
-       "data": "2027-04-05",
-       "trecho": "Julgamento das Propostas A partir de 5 de abril de 2027"
-      }
-     ],
-     "taxas": [],
-     "contratacao": [
-      "+ contrato para desenvolvimento do projeto",
-      "Minuta de Contrato para o Desenvolvimento dos Projetos"
-     ],
-     "areas": [],
-     "premios": [
-      "O valor total da premiação é de R$ 70.000,00 (setenta mil reais) , pago às Pessoas Jurídicas indicadas pelos vencedores. Todos os trabalhos submetidos a julgamento receberão Certificado de Participação."
-     ],
-     "juri": [
-      "Comissão Julgadora",
-      "• Comissão Julgadora"
-     ],
-     "participantes": [],
-     "local": [],
-     "idioma": [],
-     "documentos": [
-      {
-       "texto": "Edital Chamada Aberta nº 02/2026 – Seleção de Estudo Preliminar de Arquitetura para impla…",
-       "url": "https://chamada-aberta.institutopedra.org.br/wp-content/uploads/2026/12/0_CHAMADA-ABERTA_02-2026_1.pdf"
-      },
-      {
-       "texto": "Anexo I Programa de Necessidades",
-       "url": "https://chamada-aberta.institutopedra.org.br/wp-content/uploads/2026/11/MUBA_Anexo-I_Programa-de-Necessidades.pdf"
-      },
-      {
-       "texto": "Anexo II Minuta de Contrato para o Desenvolvimento dos Projetos",
-       "url": "https://chamada-aberta.institutopedra.org.br/wp-content/uploads/2026/11/MUBA_Anexo-II_Minuta-de-Contrato.pdf"
-      },
-      {
-       "texto": "Anexo III Declaração de Vínculo à Pessoa Jurídica e de Equipe Mínima (PDF e Word editável)",
-       "url": "https://chamada-aberta.institutopedra.org.br/wp-content/uploads/2026/11/MUBA_Anexo-III_Declaracao-de-Vinculo-e-Equipe.zip"
-      },
-      {
-       "texto": "Anexo IV Termo de Cessão de Direitos Autorais Patrimoniais (PDF e Word editável)",
-       "url": "https://chamada-aberta.institutopedra.org.br/wp-content/uploads/2026/11/MUBA_Anexo-IV_Termo-de-Cessao-de-Direitos-Autorais.zip"
-      },
-      {
-       "texto": "Anexo V Declaração de Não Impedimento (PDF e Word editável)",
-       "url": "https://chamada-aberta.institutopedra.org.br/wp-content/uploads/2026/11/MUBA_Anexo-V_Declaracao-de-Nao-Impedimento.zip"
-      },
-      {
-       "texto": "Anexo VI Plantas Cadastrais e Levantamento Topográfico (PDF e DWG)",
-       "url": "https://chamada-aberta.institutopedra.org.br/wp-content/uploads/2026/11/MUBA_Anexo-VI_Plantas-Cadastrais-e-Levantamento-Topografico.zip"
-      },
-      {
-       "texto": "Anexo VII Modelo de Prancha (PDF, IDML e INDD)",
-       "url": "https://chamada-aberta.institutopedra.org.br/wp-content/uploads/2026/11/MUBA_Anexo-VII_Modelo-de-Prancha.zip"
-      }
-     ],
-     "emails": [
-      "museudeartedabarra@institutopedra.org.br"
-     ],
-     "paginas": [
-      "https://chamada-aberta.institutopedra.org.br/"
-     ]
-    },
-    "erro": null,
-    "lido_em": "2026-12-19T01:00:40.078Z"
-   },
-   "datas": {
-    "entrega_fim": "2027-04-02"
+   "link_oficial": "https://museudacidade.com.br/"
+  }
+ },
+ {
+  "id": "bust-2026-6d71093a",
+  "motivo": "banner do site oficial (completar só preenche vazio)",
+  "body": {
+   "completar": {
+    "imagem_url": "https://storage.architecturecompetitions.com/upload/14.12.2026/e7b1d86b48d93fb62c92c99fcc03d592.png"
+   }
+  }
+ },
+ {
+  "id": "comp-2026-ceb65331",
+  "motivo": "banner do site oficial (completar só preenche vazio)",
+  "body": {
+   "completar": {
+    "imagem_url": "https://competitions.archi/wp-content/uploads/2026/11/66310.png"
    }
   }
  }

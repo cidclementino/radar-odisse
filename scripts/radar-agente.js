@@ -6,7 +6,7 @@
 //             confirma quais ids entraram (fusões e revisões aparecem no resultado do Worker).
 //   aplicar — lê data/agente/patches.json ([{ id, motivo?, body }]) e faz PATCH /api/concursos/:id.
 //             Com DRY=1 só valida e mostra o que faria. Ao final relê o registro (out/concursos-depois.json).
-// Só aceita no body: datas, link_oficial, status_interno, campos, acompanhamento (o que o PATCH do Worker suporta).
+// Só aceita no body: datas, link_oficial, status_interno, campos, acompanhamento, completar (completar só preenche vazio; o que o PATCH do Worker suporta).
 // Secrets chegam por env (WORKER_URL, SENHA); nunca são impressos.
 const fs = require('fs');
 
@@ -17,7 +17,7 @@ const DRY = process.env.DRY === '1';
 const COLLECT = process.env.COLLECT_SECRET || '';
 const NOVOS = process.env.NOVOS || 'data/agente/novos.json';
 const ARQUIVO = process.env.PATCHES || 'data/agente/patches.json';
-const PERMITIDOS = new Set(['datas', 'link_oficial', 'status_interno', 'campos', 'acompanhamento']);
+const PERMITIDOS = new Set(['datas', 'link_oficial', 'status_interno', 'campos', 'acompanhamento', 'completar']);
 const ID_OK = /^[a-z]+-\d{4}-[0-9a-f]{8}$/;
 
 function falhar(msg) { console.error('::error::' + msg); process.exit(1); }
@@ -50,6 +50,7 @@ function validar(patches) {
     const chaves = Object.keys(p.body || {});
     if (!chaves.length) falhar(`${p.id}: body vazio.`);
     for (const k of chaves) if (!PERMITIDOS.has(k)) falhar(`${p.id}: campo '${k}' não permitido (use ${[...PERMITIDOS].join(', ')}).`);
+    if ('completar' in p.body && (!p.body.completar || typeof p.body.completar !== 'object' || Array.isArray(p.body.completar))) falhar(`${p.id}: completar deve ser objeto.`);
     if ('acompanhamento' in p.body) {
       const a = p.body.acompanhamento;
       if (a !== null && (typeof a !== 'object' || Array.isArray(a))) falhar(`${p.id}: acompanhamento deve ser objeto ou null.`);

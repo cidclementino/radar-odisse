@@ -1,72 +1,29 @@
 [
  {
-  "id": "fade-2026-ec9f3766",
-  "motivo": "vencido: inscripción 30/11/2026 e entrega 02/12/2026 (cronograma da página)",
+  "id": "fade-2026-53a5f044",
+  "motivo": "capa da listagem da FADEA (miniatura 240x300 → original, 200 image/jpeg)",
   "body": {
-   "status_interno": "descartado"
+   "completar": {
+    "imagem_url": "https://fadea.org.ar/wp-content/uploads/2026/12/893375829_18648264193022636_7263703537613374008_n.jpg"
+   }
   }
  },
  {
-  "id": "fade-2026-b61d24a1",
-  "motivo": "vencido: cierre 09/12/2026 (calendário da página)",
+  "id": "fade-2026-23ed3fa6",
+  "motivo": "capa da listagem da FADEA (miniatura → original, 200 image/webp)",
   "body": {
-   "status_interno": "descartado"
+   "completar": {
+    "imagem_url": "https://fadea.org.ar/wp-content/uploads/2026/11/concurso_hospital.webp"
+   }
   }
  },
  {
-  "id": "soce-2026-4f5baadf",
-  "motivo": "vencido: entrega 25/09/2026, fallo 13/10/2026 (calendário da página)",
+  "id": "fade-2026-0c2d3214",
+  "motivo": "capa da listagem da FADEA (miniatura → original, 200 image/jpeg)",
   "body": {
-   "status_interno": "descartado"
-  }
- },
- {
-  "id": "soce-2026-b990bfc0",
-  "motivo": "vencido: cierre y entrega 30/03/2026 (calendário da página)",
-  "body": {
-   "status_interno": "descartado"
-  }
- },
- {
-  "id": "soce-2026-5cd7ce6a",
-  "motivo": "estudantil: premio para estudiantes de arquitectura, não é concurso de projeto com contratação",
-  "body": {
-   "status_interno": "descartado"
-  }
- },
- {
-  "id": "cae-2026-cfeb6f4e",
-  "motivo": "resultado: veredicto lido em 03/12/2026 (página do CAE-P)",
-  "body": {
-   "status_interno": "descartado"
-  }
- },
- {
-  "id": "cap-2026-f8fbd419",
-  "motivo": "bienal/prêmio: XXI Bienal Nacional de Arquitectura Peruana (Ayacucho 2026), não é concurso de projeto com contratação",
-  "body": {
-   "status_interno": "descartado"
-  }
- },
- {
-  "id": "cap-2026-a3f15d90",
-  "motivo": "bienal/prêmio: XXI Bienal Nacional de Arquitectura Peruana (Ayacucho 2026), não é concurso de projeto com contratação",
-  "body": {
-   "status_interno": "descartado"
-  }
- },
- {
-  "id": "cap-2026-e7a6c18f",
-  "motivo": "bienal/prêmio: XXI Bienal Nacional de Arquitectura Peruana (Ayacucho 2026), não é concurso de projeto com contratação",
-  "body": {
-   "status_interno": "descartado"
-  }
- },
- {
-  "id": "cap-2026-6f5a91f8",
-  "motivo": "bienal/prêmio: XXI Bienal Nacional de Arquitectura Peruana (Ayacucho 2026), não é concurso de projeto com contratação",
-  "body": {
-   "status_interno": "descartado"
+   "completar": {
+    "imagem_url": "https://fadea.org.ar/wp-content/uploads/2026/11/galvez-web.jpg"
+   }
   }
  }
 ]

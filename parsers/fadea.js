@@ -18,6 +18,27 @@ const FONTE = 'fadea.org.ar';
 const URL_LISTAGEM = 'https://fadea.org.ar/?page_id=1441';
 const TIMEOUT_MS = 20000;
 
+/**
+ * URL da capa do concurso na listagem. O WordPress entrega a miniatura
+ * (`...-240x300.webp`); o arquivo original é o mesmo nome sem o sufixo de
+ * tamanho — conferido na página de detalhe (concurso_hospital.webp). Se houver
+ * `srcset`, o maior candidato ganha.
+ */
+function extrairImagem(el, $) {
+  const img = $(el).find('.concurso-imagen img').first();
+  const srcset = img.attr('srcset');
+  if (srcset) {
+    const maior = srcset.split(',')
+      .map(s => s.trim().split(/\s+/))
+      .map(([url, desc]) => ({ url, w: parseInt(desc || '0', 10) || 0 }))
+      .sort((a, b) => b.w - a.w)[0]?.url;
+    if (maior) return maior;
+  }
+  const src = img.attr('src');
+  if (!src) return null;
+  return src.replace(/-\d+x\d+(?=\.(?:jpe?g|png|webp|gif|avif)$)/i, '');
+}
+
 /** Extrai os concursos vigentes do HTML da listagem. Função pura (testável). */
 function extrairDeHtml(html) {
   const $ = cheerio.load(html);
@@ -32,6 +53,7 @@ function extrairDeHtml(html) {
     itens.push({
       titulo,
       link,
+      imagem: extrairImagem(el, $),
       promotor: promotor || null,
       textoBruto: [promotor && `Organizador: ${promotor}`, apertura && `Apertura: ${apertura}`, cierre && `Cierre: ${cierre}`]
         .filter(Boolean).join(' · ').slice(0, 500),
@@ -57,7 +79,7 @@ async function parse() {
     destinado_a: null,
     escopo: ['arquitetura'],
     tipo: 'nacional',
-    imagem_url: null,
+    imagem_url: i.imagem,
     premio: null,
     inscricao: { gratuita: null, custo: null, obs: null },
     banca_definida: null,

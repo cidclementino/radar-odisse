@@ -12,7 +12,7 @@ const { criarParserWp } = require('../parsers/lib/wp-institucional');
 const HTML_FADEA = `
 <div class="concursos-grid">
   <a href="https://fadea.org.ar/?concurso=concurso-nacional-de-ideas-ciudad-8" class="concurso-item-link">
-    <div class="concurso-item"><div class="concurso-contenido">
+    <div class="concurso-item"><div class="concurso-imagen"><img src="https://fadea.org.ar/wp-content/uploads/2026/12/capa-ciudad8-240x300.jpg" class="attachment-medium size-medium wp-post-image" alt="" /></div><div class="concurso-contenido">
       <h3 class="concurso-titulo">CONCURSO NACIONAL DE IDEAS | CIUDAD 8</h3>
       <div class="concurso-meta">
         <div class="concurso-organizador"><strong>Organizador:</strong> Sociedad Central de Arquitectos (SCA)</div>
@@ -40,6 +40,14 @@ test('fadea: extrai título, link, organizador e fecha de encerramento', () => {
   assert.equal(itens[0].promotor, 'Sociedad Central de Arquitectos (SCA)');
   assert.match(itens[0].textoBruto, /Cierre: 26 de febrero de 2027/);
   assert.equal(itens[1].promotor, 'Gobierno de San Luis + Ministerio de Salud');
+  assert.equal(itens[0].imagem, 'https://fadea.org.ar/wp-content/uploads/2026/12/capa-ciudad8.jpg', 'miniatura vira o original sem sufixo de tamanho');
+});
+
+test('fadea: srcset presente escolhe o maior candidato', () => {
+  const html = `<a href="https://fadea.org.ar/?concurso=x" class="concurso-item-link">
+    <div class="concurso-imagen"><img src="https://x/a-240x300.jpg" srcset="https://x/a-240x300.jpg 240w, https://x/a.jpg 1200w" class="wp-post-image"></div>
+    <h3 class="concurso-titulo">X</h3></a>`;
+  assert.equal(fadea.extrairDeHtml(html)[0].imagem, 'https://x/a.jpg');
 });
 
 test('fadea: HTML sem grid devolve lista vazia (não quebra o enumerador)', () => {

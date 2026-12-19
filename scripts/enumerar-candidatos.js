@@ -31,7 +31,11 @@ async function main() {
 
   for (const parser of parsers) {
     try {
-      const itens = await parser.parse(conhecidos.ids);
+      // trava de segurança: uma fonte que não responde não segura as outras (8 min por parser)
+      const itens = await Promise.race([
+        parser.parse(conhecidos.ids),
+        new Promise((_, rej) => setTimeout(() => rej(new Error('tempo esgotado (8 min)')), 8 * 60 * 1000).unref()),
+      ]);
       contagem[parser.FONTE] = itens.length;
       console.log(`[${parser.FONTE}] ${itens.length} itens`);
       for (const c of itens) {
@@ -55,4 +59,4 @@ async function main() {
   if (falhas.length === parsers.length) process.exit(1); // nenhum candidato novo é normal; todas as fontes falhando não
 }
 
-main().catch(err => { console.error('Erro fatal:', err); process.exit(1); });
+main().then(() => process.exit(0)).catch(err => { console.error('Erro fatal:', err); process.exit(1); });

@@ -251,7 +251,7 @@ async function buscarPaginaListagem(categoria, pagina) {
     ? `${BASE}/cat/${categoria}/`
     : `${BASE}/cat/${categoria}/page/${pagina}/`;
 
-  const res = await fetch(url, { headers: UA });
+  const res = await fetch(url, { headers: UA, signal: AbortSignal.timeout(30000) });
   if (!res.ok) throw new Error(`competitions.archi retornou ${res.status} para ${url}`);
   const html = await res.text();
   const $ = cheerio.load(html);
@@ -304,7 +304,7 @@ async function buscarPaginaListagem(categoria, pagina) {
 
 /** Busca a página de detalhe e extrai link oficial + categories reais + indício de banca definida. */
 async function buscarDetalhe(item) {
-  const res = await fetch(item.link, { headers: UA });
+  const res = await fetch(item.link, { headers: UA, signal: AbortSignal.timeout(30000) });
   if (!res.ok) throw new Error(`competitions.archi retornou ${res.status} para ${item.link}`);
   const html = await res.text();
   const $ = cheerio.load(html);

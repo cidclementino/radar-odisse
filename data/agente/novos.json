@@ -1,583 +1,224 @@
 [
  {
-  "id": "fade-2026-53a5f044",
-  "nome": "CONCURSO NACIONAL DE IDEAS | CIUDAD 8",
-  "promotor": "Gobierno de la Ciudad de Buenos Aires (promueve) · Sociedad Central de Arquitectos (organiza)",
-  "local_projeto": "Buenos Aires, Comuna 8 (Argentina)",
-  "destinado_a": "Arquitectos, urbanistas y equipos interdisciplinarios",
+  "id": "bust-2026-277070a1",
+  "nome": "2027 AZ Awards: International Architecture and Design Competition",
+  "promotor": "AZURE Magazine",
+  "local_projeto": "Internacional (premiação; gala em Toronto, Canadá)",
+  "destinado_a": "Arquitetos, designers, arquitetos paisagistas, urbanistas, escritórios, fabricantes e estudantes de todo o mundo",
   "escopo": [
+   "arquitetura",
    "urbanismo",
-   "arquitetura"
+   "design_produto_mobiliario"
   ],
-  "tipo": "nacional",
+  "tipo": "internacional",
   "imagem_url": null,
-  "premio": "1º $30.000.000 · 2º $12.000.000 · 3º $5.000.000 (ARS)",
-  "contratacao": "Não vinculante (site oficial: «de carácter Nacional, NO vinculante, a una (1) sola prueba»)",
+  "premio": "Troféu AZ Awards + divulgação internacional (AZURE Magazine, site e mídia parceira); sem prêmio em dinheiro citado — «receive the specially designed AZ Awards trophy»",
+  "contratacao": "Sem contratação (premiação de projetos e obras)",
   "inscricao": {
    "gratuita": null,
    "custo": null,
-   "obs": "Bases SIN COSTO (página da SCA)"
+   "obs": "Taxa de inscrição não informada na página; «Early-bird deadline: December 11, 2026»"
   },
-  "banca_definida": null,
-  "banca_obs": null,
+  "banca_definida": false,
+  "banca_obs": "«Entries are evaluated by an international multidisciplinary jury of architecture and design professionals.»",
   "datas": {
-   "inscricao_fim": null,
+   "inscricao_fim": "2027-02-26",
    "entrega_fim": "2027-02-26",
    "resultado_previsto": null,
-   "texto_bruto": "«PRESENTACIÓN DE TRABAJOS 26/02/27» · «1º Premio: $ 30.000.000 / 2º Premio: $ 12.000.000 / 3º Premio: $ 5.000.000» · área de 80 hectáreas (Comuna 8)"
+   "texto_bruto": "«Register/Submit Deadline: Friday, Feb 26, 2027 11:55 PM EDT» · «Presented by AZURE Magazine, the 17th annual AZ Awards invites architects, designers, landscape architects, urban designers, firms, manufacturers, and students from around the world» · «Winners will be celebrated at the annual AZ Awards Gala in Toronto in late June 2027 and receive the specially designed AZ Awards trophy» · «Submissions opened: November 9, 2026 / Early-bird deadline: December 11, 2026 / Final submission deadline: February 26, 2027»"
   },
-  "link_oficial": "https://socearq.org/Concurso/ciudad-8-concurso-nacional-de-ideas/",
+  "link_oficial": "https://awards.azuremagazine.com/",
   "status_interno": "monitorando",
   "motivo_descarte": null,
   "fontes": [
-   "fadea.org.ar"
+   "bustler.net"
   ],
-  "fonte_url_original": "https://fadea.org.ar/?concurso=concurso-nacional-de-ideas-ciudad-8",
-  "coletado_em": "2026-12-19T20:49:09.000Z",
-  "atualizado_em": "2026-12-19T20:49:09.000Z"
+  "fonte_url_original": "https://bustler.net/competitions/10794/2027-az-awards-international-architecture-and-design-competition",
+  "coletado_em": "2026-12-21T10:20:00.000Z",
+  "atualizado_em": "2026-12-21T10:20:00.000Z"
  },
  {
-  "id": "fade-2026-23ed3fa6",
-  "nome": "CONCURSO NACIONAL – Nuevo Hospital Pediátrico San Luis",
-  "promotor": "Gobierno de San Luis + Ministerio de Salud · FADEA, Colegio de Arquitectos de San Luis e AADAIH",
-  "local_projeto": "San Luis (Argentina)",
-  "destinado_a": "Arquitectas y arquitectos de todo el país",
+  "id": "bust-2026-ef5a1792",
+  "nome": "Riverside Community Library (Porto, Portugal)",
+  "promotor": "ArchiCurate",
+  "local_projeto": "Porto, Portugal (margem do rio Douro)",
+  "destinado_a": "Estudantes e profissionais de arquitetura/design, individualmente ou em equipes multidisciplinares de até 4",
   "escopo": [
    "arquitetura"
   ],
-  "tipo": "nacional",
+  "tipo": "internacional",
   "imagem_url": null,
-  "premio": null,
-  "contratacao": null,
+  "premio": "1 vencedor + 4 runners-up + exposição de shortlist + certificado para todos os inscritos (sem prêmio em dinheiro) — «1 Winner + 4 Runners-up + Shortlist Exhibition + Certificates for All Entrants»",
+  "contratacao": "Sem contratação (concurso de ideias)",
   "inscricao": {
-   "gratuita": null,
-   "custo": null,
-   "obs": null
+   "gratuita": false,
+   "custo": "US$ 25 (early bird até 31/01/2027) · US$ 45 (standard até 23/02/2027); 33% de desconto para estudantes (código STUDENT)",
+   "obs": "«Registration Fees: $25 USD (Early Bird) / $45 USD (Standard)»"
   },
-  "banca_definida": null,
+  "banca_definida": false,
   "banca_obs": null,
   "datas": {
-   "inscricao_fim": null,
-   "entrega_fim": "2027-02-01",
+   "inscricao_fim": "2027-02-23",
+   "entrega_fim": "2027-02-28",
    "resultado_previsto": null,
-   "texto_bruto": "«Concurso Nacional de Ideas y Anteproyectos: Nuevo Hospital Pediátrico San Luis» · Apertura 6 de octubre de 2026 · Cierre 1 de febrero de 2027"
+   "texto_bruto": "«Registration Deadline: Tuesday, Feb 23, 2027 11:55 PM BST» · «Submission Deadline: Sunday, Feb 28, 2027 11:55 PM BST» · «Fees: USD 25 early bird until 31 Jan 2027; USD 45 standard until 23 Feb 2027. Students get 33% off with code STUDENT.» · «Eligibility: individuals or multidisciplinary teams of up to 4.» · «Deliverable: 1 x A1 Presentation Board (PDF)»"
   },
-  "link_oficial": null,
+  "link_oficial": "https://archicurate.com/product/riverside-community-library-porto/",
   "status_interno": "monitorando",
   "motivo_descarte": null,
   "fontes": [
-   "fadea.org.ar"
+   "bustler.net"
   ],
-  "fonte_url_original": "https://fadea.org.ar/?concurso=concurso-nacional-nuevo-hospital-pediatrico-san-luis",
-  "coletado_em": "2026-12-19T20:49:09.000Z",
-  "atualizado_em": "2026-12-19T20:49:09.000Z"
+  "fonte_url_original": "https://bustler.net/competitions/10775/riverside-community-library-porto-portugal",
+  "coletado_em": "2026-12-21T10:20:00.000Z",
+  "atualizado_em": "2026-12-21T10:20:00.000Z"
  },
  {
-  "id": "fade-2026-0c2d3214",
-  "nome": "Concurso «Diagonal Fundación»: un nuevo espacio público para el corredor ferroviario de Gálvez",
-  "promotor": "Municipalidad de Gálvez · CAUPSF (organiza)",
-  "local_projeto": "Gálvez, Santa Fe (Argentina)",
-  "destinado_a": "Arquitectas y arquitectos matriculados y habilitados en el CAUPSF",
+  "id": "bust-2026-b534c265",
+  "nome": "Waterfront Relaxation Pavilion (Helsinki, Finland)",
+  "promotor": "ArchiCurate",
+  "local_projeto": "Helsínquia, Finlândia (orla costeira: Katajanokka, Kaivopuisto, Töölönlahti ou frente portuária)",
+  "destinado_a": "Arquitetos, arquitetos paisagistas, estudantes e equipes multidisciplinares de todo o mundo",
+  "escopo": [
+   "arquitetura",
+   "paisagismo"
+  ],
+  "tipo": "internacional",
+  "imagem_url": null,
+  "premio": "1 vencedor (feature internacional, entrevista, Certificate of Excellence); 4 runners-up (feature digital, Certificate of Achievement); galeria de shortlist; certificados",
+  "contratacao": "Sem contratação (concurso de ideias)",
+  "inscricao": {
+   "gratuita": false,
+   "custo": "US$ 25 a US$ 45, conforme a fase de inscrição",
+   "obs": "«Fees: USD 25 to USD 45, rising by registration phase.»"
+  },
+  "banca_definida": false,
+  "banca_obs": null,
+  "datas": {
+   "inscricao_fim": "2027-03-20",
+   "entrega_fim": "2027-03-31",
+   "resultado_previsto": null,
+   "texto_bruto": "«Registration Deadline: Saturday, Mar 20, 2027 11:55 PM BST» · «Submission Deadline: Wednesday, Mar 31, 2027 11:55 PM BST» · «Registration closes: 20 March 2027. Final submission deadline: 31 March 2027.» · «Eligibility: architects, landscape architects, students and multidisciplinary teams worldwide.»"
+  },
+  "link_oficial": "https://archicurate.com/product/waterfront-relaxation-pavilion-helsinki/",
+  "status_interno": "monitorando",
+  "motivo_descarte": null,
+  "fontes": [
+   "bustler.net"
+  ],
+  "fonte_url_original": "https://bustler.net/competitions/10776/waterfront-relaxation-pavilion-helsinki-finland",
+  "coletado_em": "2026-12-21T10:20:00.000Z",
+  "atualizado_em": "2026-12-21T10:20:00.000Z"
+ },
+ {
+  "id": "comp-2026-ec2982b4",
+  "nome": "Dark Sky Pavilion. International Architecture Competition",
+  "promotor": "Concursos AG360",
+  "local_projeto": "México (deserto; pabellón nocturno para observação do céu)",
+  "destinado_a": "Arquitetos e estudantes de arquitetura de todo o mundo",
+  "escopo": [
+   "arquitetura"
+  ],
+  "tipo": "internacional",
+  "imagem_url": null,
+  "premio": "1º prêmio US$ 8.000 + booklet virtual das melhores propostas; 3 menções honrosas — «1er Premio US $ 8,000 + Booklet virtual de las mejores propuestas»",
+  "contratacao": "Sem contratação (concurso de ideias)",
+  "inscricao": {
+   "gratuita": false,
+   "custo": "US$ 67 (01–23/12/2026) · US$ 85 (24/12/2026–16/01/2027) · US$ 97 (17–31/01/2027)",
+   "obs": "«Registro Especial ... US $ 67.00 · Registro Temprano ... US $ 85.00 · Registro Tardío ... US $ 97.00»"
+  },
+  "banca_definida": false,
+  "banca_obs": null,
+  "datas": {
+   "inscricao_fim": "2027-01-31",
+   "entrega_fim": "2027-02-15",
+   "resultado_previsto": "2027-03-05",
+   "texto_bruto": "«31 de enero | Finaliza período de inscripciones» · «15 de fecrero 2027 | Fecha límite de envío de propuestas» · «03 de marzo | Fallo del jurado» · «05 de marzo | Difusión de resultados» · «PREMIOS: US $8,000» · «Se invita a todos los Arquitectos y Estudiantes de Arquitectura del Mundo.»"
+  },
+  "link_oficial": "http://www.concursosag360.com",
+  "status_interno": "monitorando",
+  "motivo_descarte": null,
+  "fontes": [
+   "competitions.archi"
+  ],
+  "fonte_url_original": "https://competitions.archi/competition/dark-sky-pavilion-international-architecture-competition/",
+  "coletado_em": "2026-12-21T10:20:00.000Z",
+  "atualizado_em": "2026-12-21T10:20:00.000Z"
+ },
+ {
+  "id": "comp-2026-24c81468",
+  "nome": "Urban River Reclamation Park",
+  "promotor": "Archiol Competitions",
+  "local_projeto": "Sítio hipotético: trecho de rio urbano degradado de 1–2 km em contexto urbano denso (internacional)",
+  "destinado_a": "Arquitetos, urbanistas, arquitetos paisagistas e planejadores",
   "escopo": [
    "urbanismo",
    "paisagismo",
    "arquitetura"
   ],
-  "tipo": "nacional",
+  "tipo": "internacional",
   "imagem_url": null,
-  "premio": null,
-  "contratacao": "Não vinculante (página: «de carácter provincial, no vinculante y a una sola vuelta»)",
+  "premio": "TOP 3 vencedores: publicação, Certificate of Recognition, jury report, entrevista, free memberships; menção honrosa x5 e menção especial x1; shortlist x30 — «The final prize amounts depend on the total number of entries received»",
+  "contratacao": "Sem contratação (concurso de ideias)",
   "inscricao": {
-   "gratuita": null,
-   "custo": null,
-   "obs": "Bases e inscrição na Plataforma de Concursos do Colegio de Santa Fe"
+   "gratuita": false,
+   "custo": "US$ 51 a US$ 58 conforme a fase; última fase (18/12/2026–04/01/2027): US$ 58",
+   "obs": "«Late Registrations ... End Date: 4th January 2027 ... Fees: $58»"
   },
-  "banca_definida": null,
+  "banca_definida": false,
   "banca_obs": null,
   "datas": {
-   "inscricao_fim": null,
-   "entrega_fim": "2027-02-15",
-   "resultado_previsto": null,
-   "texto_bruto": "«Apertura del concurso: 23 de octubre de 2026» · «Cierre: 15 de febrero de 2027» · intervenção de 171.800 m² (Parque Norte, Paseo del Centenario e Parque Sur)"
+   "inscricao_fim": "2027-01-04",
+   "entrega_fim": "2027-01-14",
+   "resultado_previsto": "2027-03-20",
+   "texto_bruto": "«4 January 2027 Registration — Final registration deadline for architects and designers worldwide» · «14 January 2027 Submission — Final deadline for submitting groundbreaking architectural proposals» · «20 March 2027 Results» · «All deadlines are 11:59 PM UTC» · DIVERGÊNCIA: a listagem do competitions.archi dizia «13 January 2027 Submission» e «19 March 2027 Results»; vale o site oficial"
   },
-  "link_oficial": null,
+  "link_oficial": "https://www.archiolcompetitions.com/competitions/urban_river_reclamation_park",
   "status_interno": "monitorando",
   "motivo_descarte": null,
   "fontes": [
-   "fadea.org.ar"
+   "competitions.archi"
   ],
-  "fonte_url_original": "https://fadea.org.ar/?concurso=concurso-diagonal-fundacion-un-nuevo-espacio-publico-para-el-corredor-ferroviario-de-galvez",
-  "coletado_em": "2026-12-19T20:49:09.000Z",
-  "atualizado_em": "2026-12-19T20:49:09.000Z"
+  "fonte_url_original": "https://competitions.archi/competition/urban-river-reclamation-park/",
+  "coletado_em": "2026-12-21T10:20:00.000Z",
+  "atualizado_em": "2026-12-21T10:20:00.000Z"
  },
  {
-  "id": "fade-2026-ec9f3766",
-  "nome": "Concurso Provincial de Ideas “Una Vuelta al Centro – Galería Oriental”",
-  "promotor": "Confitería Oriental (promotora) · CAPC + Regional 1, com a adhesión de la Municipalidad de Córdoba",
-  "local_projeto": "Córdoba (Argentina)",
-  "destinado_a": null,
-  "escopo": [
-   "arquitetura"
-  ],
-  "tipo": "nacional",
-  "imagem_url": null,
-  "premio": "1º U$S 10.000 · 2º U$S 5.000 · menções a critério do júri",
-  "contratacao": null,
-  "inscricao": {
-   "gratuita": null,
-   "custo": null,
-   "obs": null
-  },
-  "banca_definida": null,
-  "banca_obs": null,
-  "datas": {
-   "inscricao_fim": "2026-11-30",
-   "entrega_fim": "2026-12-02",
-   "resultado_previsto": null,
-   "texto_bruto": "«Inscripción: 30 de noviembre de 2026, 23:59 h · Presentación de trabajos hasta: 2 de diciembre de 2026, 16:00 h · Fallo del jurado: 14 de diciembre de 2026» — VENCIDO"
-  },
-  "link_oficial": null,
-  "status_interno": "monitorando",
-  "motivo_descarte": null,
-  "fontes": [
-   "fadea.org.ar"
-  ],
-  "fonte_url_original": "https://fadea.org.ar/?concurso=concurso-provincial-de-ideas-una-vuelta-al-centro-galeria-oriental",
-  "coletado_em": "2026-12-19T20:49:09.000Z",
-  "atualizado_em": "2026-12-19T20:49:09.000Z"
- },
- {
-  "id": "fade-2026-b61d24a1",
-  "nome": "Concurso Provincial de Ideas y Anteproyecto para el Edificio “Proyecto Empaque Finnegans”",
-  "promotor": "FINNEGANS (promove) · CAPER (organiza)",
-  "local_projeto": "Concordia, Entre Ríos (Argentina)",
-  "destinado_a": null,
-  "escopo": [
-   "arquitetura"
-  ],
-  "tipo": "nacional",
-  "imagem_url": null,
-  "premio": "1º $7.879.272 · 2º $3.376.480 (ARS)",
-  "contratacao": null,
-  "inscricao": {
-   "gratuita": null,
-   "custo": null,
-   "obs": null
-  },
-  "banca_definida": null,
-  "banca_obs": null,
-  "datas": {
-   "inscricao_fim": null,
-   "entrega_fim": "2026-12-09",
-   "resultado_previsto": null,
-   "texto_bruto": "«Calendario • Apertura: 6 de noviembre • Cierre: 9 de diciembre» — VENCIDO"
-  },
-  "link_oficial": null,
-  "status_interno": "monitorando",
-  "motivo_descarte": null,
-  "fontes": [
-   "fadea.org.ar"
-  ],
-  "fonte_url_original": "https://fadea.org.ar/?concurso=concurso-provincial-de-ideas-y-anteproyecto-para-el-edificio-proyecto-empaque-finnegans",
-  "coletado_em": "2026-12-19T20:49:09.000Z",
-  "atualizado_em": "2026-12-19T20:49:09.000Z"
- },
- {
-  "id": "soce-2026-4f5baadf",
-  "nome": "Concurso Identidad BA: Diseño de Elementos Urbanos para el Microcentro",
-  "promotor": "Gobierno de la Ciudad Autónoma de Buenos Aires (promotora) · Sociedad Central de Arquitectos (organizadora)",
-  "local_projeto": "Buenos Aires, Microcentro (Argentina)",
-  "destinado_a": null,
+  "id": "comp-2026-42a9e864",
+  "nome": "The Bath in the Lake Competition",
+  "promotor": "Madeby (madebyprojects.com)",
+  "local_projeto": "Sítio natural a definir — concurso de ideias sobre a tipologia do banho na paisagem (internacional)",
+  "destinado_a": "Profissionais e estudantes de arquitetura (categorias «For professionals», «For students», «Young architects»)",
   "escopo": [
    "arquitetura",
-   "design_produto_mobiliario"
+   "paisagismo"
   ],
-  "tipo": "nacional",
+  "tipo": "internacional",
   "imagem_url": null,
-  "premio": null,
-  "contratacao": null,
+  "premio": "total 7.000€: 1º 3.000€ · 2º 1.250€ · 3º 1.000€ · 5 menções ouro 150€ · 10 menções honrosas 100€",
+  "contratacao": "Sem contratação (concurso de ideias)",
   "inscricao": {
-   "gratuita": null,
-   "custo": null,
-   "obs": "Bases sin costo"
+   "gratuita": false,
+   "custo": "Standard 69€ + IVA · Late 79€ + IVA (early 59€ encerrado)",
+   "obs": "«Early 59,00 € + VAT — Registration closed» · «Standard 69,00 € + VAT» · «Late 79,00 € + VAT»"
   },
-  "banca_definida": null,
+  "banca_definida": false,
   "banca_obs": null,
   "datas": {
-   "inscricao_fim": null,
-   "entrega_fim": "2026-09-25",
+   "inscricao_fim": "2027-02-28",
+   "entrega_fim": "2027-02-28",
    "resultado_previsto": null,
-   "texto_bruto": "«Calendario del Concurso: Apertura: 27/7/2026 · Presentación de trabajos, Nueva fecha: 25/9/2026 (hasta las 17:00 hs) · Fallo jurado: 13/10/2026» — VENCIDO"
+   "texto_bruto": "«Submission: 28th February 2027 / Registration: 28th February 2027» · «Prizes: 7.000€» · «1st Prize – 3.000€ / 2nd Prize – 1.250€ / 3rd Prize – 1.000€» · «Type: Open Call, Ideas Competition»"
   },
-  "link_oficial": null,
+  "link_oficial": "https://www.madebyprojects.com/en/contests/el-bano-en-el-lago",
   "status_interno": "monitorando",
   "motivo_descarte": null,
   "fontes": [
-   "socearq.org"
+   "competitions.archi"
   ],
-  "fonte_url_original": "https://socearq.org/Concurso/concurso-identidad-ba-diseno-de-elementos-urbanos-para-el-microcentro/",
-  "coletado_em": "2026-12-19T20:49:09.000Z",
-  "atualizado_em": "2026-12-19T20:49:09.000Z"
- },
- {
-  "id": "soce-2026-b990bfc0",
-  "nome": "CONCURSO NACIONAL DE IDEAS LOS LAGARTOS COUNTRY CLUB",
-  "promotor": "Los Lagartos Country Club (promotor) · Sociedad Central de Arquitectos (organiza)",
-  "local_projeto": "Los Lagartos (Argentina)",
-  "destinado_a": null,
-  "escopo": [
-   "arquitetura",
-   "urbanismo"
-  ],
-  "tipo": "nacional",
-  "imagem_url": null,
-  "premio": "1ª etapa: U$S 3.000 para os trabalhos selecionados (sem ordem de mérito)",
-  "contratacao": "Custo de inscrição: $25.000 (pesos veinticinco mil) — «El costo de la inscripción es de $25.000»",
-  "inscricao": {
-   "gratuita": null,
-   "custo": null,
-   "obs": "Inscrição paga (página, item 1.4.6)"
-  },
-  "banca_definida": null,
-  "banca_obs": null,
-  "datas": {
-   "inscricao_fim": null,
-   "entrega_fim": "2026-03-30",
-   "resultado_previsto": null,
-   "texto_bruto": "«Calendario del Concurso: Apertura: 23 de enero · Cierre y Entrega: 30 de marzo 2026 (prorroga nueva fecha)» — VENCIDO"
-  },
-  "link_oficial": null,
-  "status_interno": "monitorando",
-  "motivo_descarte": null,
-  "fontes": [
-   "socearq.org"
-  ],
-  "fonte_url_original": "https://socearq.org/Concurso/concurso-nacional-de-ideas-los-lagartos-country-club/",
-  "coletado_em": "2026-12-19T20:49:09.000Z",
-  "atualizado_em": "2026-12-19T20:49:09.000Z"
- },
- {
-  "id": "soce-2026-5cd7ce6a",
-  "nome": "PREMIO NACIONAL CLARIN-SCA PARA ESTUDIANTES DE ARQUITECTURA 2026/2027",
-  "promotor": "Sociedad Central de Arquitectos (SCA) + Clarín ARQ",
-  "local_projeto": "Argentina",
-  "destinado_a": "Estudantes de arquitectura (prêmio estudantil)",
-  "escopo": [
-   "arquitetura"
-  ],
-  "tipo": "nacional",
-  "imagem_url": null,
-  "premio": null,
-  "contratacao": null,
-  "inscricao": {
-   "gratuita": null,
-   "custo": null,
-   "obs": null
-  },
-  "banca_definida": null,
-  "banca_obs": null,
-  "datas": {
-   "inscricao_fim": null,
-   "entrega_fim": "2027-02-26",
-   "resultado_previsto": null,
-   "texto_bruto": "«PREMIO NACIONAL CLARIN-SCA PARA ESTUDIANTES DE ARQUITECTURA» · «Entrega de trabajos: 26 de febrero · Fallo de Jurado: 6 de marzo» — prêmio estudantil, não é concurso de projeto com contratação"
-  },
-  "link_oficial": null,
-  "status_interno": "monitorando",
-  "motivo_descarte": null,
-  "fontes": [
-   "socearq.org"
-  ],
-  "fonte_url_original": "https://socearq.org/Concurso/premio-nacional-clarin-sca-para-estudiantes-de-arquitectura-2026-2027/",
-  "coletado_em": "2026-12-19T20:49:09.000Z",
-  "atualizado_em": "2026-12-19T20:49:09.000Z"
- },
- {
-  "id": "cae-2026-cfeb6f4e",
-  "nome": "CONCURSO DE IDEAS DISEÑO DE LA NUEVA SEDE QUITO TENIS Y GOLF CLUB",
-  "promotor": "Quito Tenis y Golf Club · CAE-P (assessoria)",
-  "local_projeto": null,
-  "destinado_a": null,
-  "escopo": [
-   "arquitetura"
-  ],
-  "tipo": "nacional",
-  "imagem_url": null,
-  "premio": null,
-  "contratacao": null,
-  "inscricao": {
-   "gratuita": null,
-   "custo": null,
-   "obs": null
-  },
-  "banca_definida": null,
-  "banca_obs": null,
-  "datas": {
-   "inscricao_fim": null,
-   "entrega_fim": "2026-12-03",
-   "resultado_previsto": null,
-   "texto_bruto": "«VEREDICTO DEL CONCURSO … en acto público el día 3 de diciembre de 2026 se dio lectura al veredicto del jurado» — RESULTADO publicado, não é oportunidade aberta"
-  },
-  "link_oficial": null,
-  "status_interno": "monitorando",
-  "motivo_descarte": null,
-  "fontes": [
-   "cae.org.ec"
-  ],
-  "fonte_url_original": "https://cae.org.ec/concurso-de-ideas-diseno-de-la-nueva-sede-quito-tenis-y-golf-club/",
-  "coletado_em": "2026-12-19T20:49:09.000Z",
-  "atualizado_em": "2026-12-19T20:49:09.000Z"
- },
- {
-  "id": "cap-2026-f8fbd419",
-  "nome": "Bienal Nacional de Arquitectura Peruana 2026",
-  "promotor": "Colegio de Arquitectos del Perú (CAP)",
-  "local_projeto": "Peru",
-  "destinado_a": null,
-  "escopo": [
-   "arquitetura"
-  ],
-  "tipo": "nacional",
-  "imagem_url": null,
-  "premio": null,
-  "contratacao": null,
-  "inscricao": {
-   "gratuita": null,
-   "custo": null,
-   "obs": null
-  },
-  "banca_definida": null,
-  "banca_obs": null,
-  "datas": {
-   "inscricao_fim": "2026-10-11",
-   "entrega_fim": "2026-10-11",
-   "resultado_previsto": null,
-   "texto_bruto": "«Bienal Nacional de Arquitectura Peruana 2026» — evento/bienal — BIENAL/PRÊMIO, não concurso de projeto com contratação"
-  },
-  "link_oficial": null,
-  "status_interno": "monitorando",
-  "motivo_descarte": null,
-  "fontes": [
-   "cap.org.pe"
-  ],
-  "fonte_url_original": "https://cap.org.pe/2026/04/17/bienal-nacional-de-arquitectura-peruana-2026/",
-  "coletado_em": "2026-12-19T20:49:09.000Z",
-  "atualizado_em": "2026-12-19T20:49:09.000Z"
- },
- {
-  "id": "cap-2026-a3f15d90",
-  "nome": "AMPLIACIÓN DE PLAZO | CONCURSO NACIONAL",
-  "promotor": "Colegio de Arquitectos del Perú (CAP)",
-  "local_projeto": "Peru",
-  "destinado_a": null,
-  "escopo": [
-   "arquitetura"
-  ],
-  "tipo": "nacional",
-  "imagem_url": null,
-  "premio": null,
-  "contratacao": null,
-  "inscricao": {
-   "gratuita": null,
-   "custo": null,
-   "obs": null
-  },
-  "banca_definida": null,
-  "banca_obs": null,
-  "datas": {
-   "inscricao_fim": "2026-10-11",
-   "entrega_fim": "2026-10-11",
-   "resultado_previsto": null,
-   "texto_bruto": "«… amplía el plazo de presentación de trabajos. Nuevo cierre: 11 de octubre de 2026» — BIENAL/PRÊMIO, não concurso de projeto com contratação"
-  },
-  "link_oficial": null,
-  "status_interno": "monitorando",
-  "motivo_descarte": null,
-  "fontes": [
-   "cap.org.pe"
-  ],
-  "fonte_url_original": "https://cap.org.pe/2026/09/30/ampliacion-de-plazo-concurso-nacional/",
-  "coletado_em": "2026-12-19T20:49:09.000Z",
-  "atualizado_em": "2026-12-19T20:49:09.000Z"
- },
- {
-  "id": "cap-2026-32c1906c",
-  "nome": "¡Bases disponibles las del Concurso de la XXI Bienal Nacional de Arquitectura Peruana!",
-  "promotor": "Colegio de Arquitectos del Perú (CAP)",
-  "local_projeto": "Peru",
-  "destinado_a": null,
-  "escopo": [
-   "arquitetura"
-  ],
-  "tipo": "nacional",
-  "imagem_url": null,
-  "premio": null,
-  "contratacao": null,
-  "inscricao": {
-   "gratuita": null,
-   "custo": null,
-   "obs": null
-  },
-  "banca_definida": null,
-  "banca_obs": null,
-  "datas": {
-   "inscricao_fim": "2026-10-11",
-   "entrega_fim": "2026-10-11",
-   "resultado_previsto": null,
-   "texto_bruto": "bases publicadas (4 de agosto de 2026) do Concurso Nacional da XXI Bienal — cierre 11/10/2026 — BIENAL/PRÊMIO, não concurso de projeto com contratação"
-  },
-  "link_oficial": null,
-  "status_interno": "monitorando",
-  "motivo_descarte": null,
-  "fontes": [
-   "cap.org.pe"
-  ],
-  "fonte_url_original": "https://cap.org.pe/2026/08/04/bases-disponibles-las-del-concurso-de-la-xxi-bienal-nacional-de-arquitectura-peruana/",
-  "coletado_em": "2026-12-19T20:49:09.000Z",
-  "atualizado_em": "2026-12-19T20:49:09.000Z"
- },
- {
-  "id": "cap-2026-0afa7918",
-  "nome": "Comunicado | Concurso Nacional – XXI Bienal Nacional de Arquitectura Peruana – Ayacucho 2026",
-  "promotor": "Colegio de Arquitectos del Perú (CAP)",
-  "local_projeto": "Peru",
-  "destinado_a": null,
-  "escopo": [
-   "arquitetura"
-  ],
-  "tipo": "nacional",
-  "imagem_url": null,
-  "premio": null,
-  "contratacao": null,
-  "inscricao": {
-   "gratuita": null,
-   "custo": null,
-   "obs": null
-  },
-  "banca_definida": null,
-  "banca_obs": null,
-  "datas": {
-   "inscricao_fim": "2026-10-11",
-   "entrega_fim": "2026-10-11",
-   "resultado_previsto": null,
-   "texto_bruto": "comunicado da XXI Bienal (Ayacucho 2026) — cierre 11/10/2026 — BIENAL/PRÊMIO, não concurso de projeto com contratação"
-  },
-  "link_oficial": null,
-  "status_interno": "monitorando",
-  "motivo_descarte": null,
-  "fontes": [
-   "cap.org.pe"
-  ],
-  "fonte_url_original": "https://cap.org.pe/2026/10/29/comunicado-concurso-nacional-xxi-bienal-nacional-de-arquitectura-peruana-ayacucho-2026/",
-  "coletado_em": "2026-12-19T20:49:09.000Z",
-  "atualizado_em": "2026-12-19T20:49:09.000Z"
- },
- {
-  "id": "cap-2026-457a268b",
-  "nome": "CATEGORÍA VIII PREMIO GAUDÍ SE SUMA A LA XXI BIENAL NACIONAL DE ARQUITECTURA PERUANA",
-  "promotor": "Colegio de Arquitectos del Perú (CAP)",
-  "local_projeto": "Peru",
-  "destinado_a": null,
-  "escopo": [
-   "arquitetura"
-  ],
-  "tipo": "nacional",
-  "imagem_url": null,
-  "premio": null,
-  "contratacao": null,
-  "inscricao": {
-   "gratuita": null,
-   "custo": null,
-   "obs": null
-  },
-  "banca_definida": null,
-  "banca_obs": null,
-  "datas": {
-   "inscricao_fim": "2026-10-11",
-   "entrega_fim": "2026-10-11",
-   "resultado_previsto": null,
-   "texto_bruto": "categoria/prêmio dentro da XXI Bienal (Ayacucho 2026) — BIENAL/PRÊMIO, não concurso de projeto com contratação"
-  },
-  "link_oficial": null,
-  "status_interno": "monitorando",
-  "motivo_descarte": null,
-  "fontes": [
-   "cap.org.pe"
-  ],
-  "fonte_url_original": "https://cap.org.pe/2026/09/23/categoria-viii-premio-gaudi-se-suma-a-la-xxi-bienal-nacional-de-arquitectura-peruana/",
-  "coletado_em": "2026-12-19T20:49:09.000Z",
-  "atualizado_em": "2026-12-19T20:49:09.000Z"
- },
- {
-  "id": "cap-2026-e7a6c18f",
-  "nome": "¡Concurso Nacional de Ensayos de Arquitectura 2026!",
-  "promotor": "Colegio de Arquitectos del Perú (CAP)",
-  "local_projeto": "Peru",
-  "destinado_a": null,
-  "escopo": [
-   "arquitetura"
-  ],
-  "tipo": "nacional",
-  "imagem_url": null,
-  "premio": null,
-  "contratacao": null,
-  "inscricao": {
-   "gratuita": null,
-   "custo": null,
-   "obs": null
-  },
-  "banca_definida": null,
-  "banca_obs": null,
-  "datas": {
-   "inscricao_fim": "2026-09-21",
-   "entrega_fim": "2026-09-22",
-   "resultado_previsto": null,
-   "texto_bruto": "«Inscripciones: hasta el 21 de septiembre de 2026 · Presentación de ensayos: 22 de septiembre de 2026» — concurso de ensaio, vencido — BIENAL/PRÊMIO, não concurso de projeto com contratação"
-  },
-  "link_oficial": null,
-  "status_interno": "monitorando",
-  "motivo_descarte": null,
-  "fontes": [
-   "cap.org.pe"
-  ],
-  "fonte_url_original": "https://cap.org.pe/2026/08/18/concurso-nacional-de-ensayos-de-arquitectura-2026/",
-  "coletado_em": "2026-12-19T20:49:09.000Z",
-  "atualizado_em": "2026-12-19T20:49:09.000Z"
- },
- {
-  "id": "cap-2026-6f5a91f8",
-  "nome": "Concurso Nacional de Logotipo y Afiche para la XXI Bienal Nacional de Arquitectura Peruana",
-  "promotor": "Colegio de Arquitectos del Perú (CAP)",
-  "local_projeto": "Peru",
-  "destinado_a": null,
-  "escopo": [
-   "arquitetura"
-  ],
-  "tipo": "nacional",
-  "imagem_url": null,
-  "premio": null,
-  "contratacao": null,
-  "inscricao": {
-   "gratuita": null,
-   "custo": null,
-   "obs": null
-  },
-  "banca_definida": null,
-  "banca_obs": null,
-  "datas": {
-   "inscricao_fim": "2026-05-21",
-   "entrega_fim": "2026-05-21",
-   "resultado_previsto": null,
-   "texto_bruto": "concurso de logotipo e cartaz da XXI Bienal — peça gráfica, não projeto de arquitetura — BIENAL/PRÊMIO, não concurso de projeto com contratação"
-  },
-  "link_oficial": null,
-  "status_interno": "monitorando",
-  "motivo_descarte": null,
-  "fontes": [
-   "cap.org.pe"
-  ],
-  "fonte_url_original": "https://cap.org.pe/2026/05/21/concurso-nacional-de-logotipo-y-afiche-para-la-xxi-bienal-nacional-de-arquitectura-peruana-ayacucho-2026/",
-  "coletado_em": "2026-12-19T20:49:09.000Z",
-  "atualizado_em": "2026-12-19T20:49:09.000Z"
+  "fonte_url_original": "https://competitions.archi/competition/the-bath-in-the-lake-competition/",
+  "coletado_em": "2026-12-21T10:20:00.000Z",
+  "atualizado_em": "2026-12-21T10:20:00.000Z"
  }
 ]

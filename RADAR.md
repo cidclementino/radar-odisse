@@ -126,21 +126,29 @@ que fundir errado), mas significa que a fila de revisão pode ter mais itens
 
 ## Interface — pilha de cards
 
-- Ordenação: **por proximidade do prazo de inscrição** (mais urgente primeiro).
-  Concursos sem `inscricao_fim` informado ficam por último. *(Decisão
+- Ordenação: **por proximidade do prazo exibido** (mais urgente primeiro).
+  O prazo é o de `prazoDoConcurso` (`js/comum.js`): o fim da inscrição; quando o
+  concurso está **inscrito**, a entrega das propostas (inscrição vencida não
+  arquiva quem já entrou). Concursos sem data informada ficam por último. *(Decisão
   revisada — originalmente era "mais recentemente adicionado primeiro"; troca
   feita depois de ver a lista renderizada e notar que ordem por data de
-  urgência é mais útil na prática.)*
+  urgência é mais útil na prática. A exceção do inscrito entrou em 24/12/2026,
+  quando o Dey Memorial saiu da lista no fim da inscrição com a entrega em aberto.)*
 - Filtro padrão: mostra só `status_interno = "monitorando"` **e** ainda não
   encerrado. Toggle no topo revela `descartado`, `inscrito` e encerrados.
-- Cor da borda — calculada a partir de `inscricao_fim`:
+- Cor da borda — calculada a partir do prazo exibido (mesma regra da ordenação;
+  no inscrito, a entrega):
   - `≤ 15 dias` → vermelho
   - `16–45 dias` → laranja
   - `> 45 dias` → verde
   - desconhecido ou encerrado → cinza
+- "Arquivados e encerrados" reúne quem foi arquivado à mão **e** quem passou do
+  prazo exibido. Fim de inscrição não arquiva item `inscrito`: ele só encerra
+  quando vence a entrega das propostas.
 - Card compacto mostra: banner (paisagem, imagem de capa), tags de escopo,
-  nome, local, número grande de dias + label estática "dias para o fim das
-  inscrições" (o número não se repete no texto). **Não mostra** o rótulo
+  nome, local, número grande de dias + o alvo do prazo ("dias para o fim das
+  inscrições", "dias para a entrega do projeto" no inscrito), com a data ao
+  lado (o número não se repete no texto). **Não mostra** o rótulo
   nacional/internacional (removido — já é redundante com o local).
 - Clicar no card (ou Enter/Espaço com foco no card) expande um painel de
   detalhe com: promotor, destinado a, condição de inscrição, prêmio, banca
